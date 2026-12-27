@@ -1,0 +1,48 @@
+body {
+    background-color: #fff8e9;
+    color: #252542;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.planet-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin: 40px;
+}
+
+.planet {
+    text-align: center;
+}
+
+.earth {
+    width: 80px;
+    height: 80px;
+    background-color: #3988df;
+    border-radius: 50%;
+}
+
+.sun {
+    width: 240px;
+    height: 240px;
+    background-color: #ffbd38;
+    border-radius: 50%;
+}
+
+.slider-container {
+    margin: 40px;
+}
+
+input[type="range"] {
+    width: 300px;
+}
